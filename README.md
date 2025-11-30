@@ -4,7 +4,7 @@
 
 ![Preview do Projeto](./Screenshot.png)
 
-Você pode visualizar o layout do projeto através [deste link](...).
+Você pode visualizar o layout do projeto através [deste link](https://cjzinn.github.io/grove-street-database/).
 
 ## 💻 Sobre o Projeto
 
@@ -29,6 +29,12 @@ O objetivo principal foi praticar a manipulação de **Arrays em JavaScript**, o
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
+## 🚀 Como testar na sua máquina
+
+1. **Clone o repositório:**
+   ```bash
+   git clone [https://github.com/Cjzinn/grove-street-database.git](https://github.com/Cjzinn/grove-street-database.git)
+
 ## 🧠 Destaque do Código
 
 Um dos pontos principais é o sistema de filtragem inteligente. O buscador não olha apenas o nome, mas também "tags" escondidas, permitindo encontrar cheats por contexto (ex: buscar "dinheiro" e achar "HESOYAM").
@@ -50,9 +56,3 @@ const filteredList = cheatList.filter(cheat => {
            cheat.code.toLowerCase().includes(searchTerm) ||
            cheat.tags.includes(searchTerm);
 });
-
-## 🚀 Como testar na sua máquina
-
-1. **Clone o repositório:**
-   ```bash
-   git clone https://github.com/Cjzinn/grove-street-calculator.git
